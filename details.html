@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>LIST OF STUDENTS</header>
+    <div class="head">  
+    <button id="add-btn">Add</button>
+    </div>
+    <table class="table">
+        <thead>
+        <tr class="tablehead"> 
+            <th >Name</th>
+            <th >Age</th>
+            <th >Sex</th>
+            <th >Phone Number</th>
+            <th >E-mail</th>
+        </tr> 
+        </thead>
+        <tbody id="display-studentform" >
+        </tbody>
+    </table>
+    <dialog id="student-form">
+    <form>
+        <label for="name" >Name : </label>
+        <input type="text" id="name" placeholder="Enter Student Name" required>
+        <br>
+        <label for="age" >Age : </label>
+        <input type="number" id="age" placeholder="Enter Student Age" required>
+        <br>
+        <label for="sex" >Sex : </label>
+        <input type="radio"  name="gender" value="Female" > Female
+        <input type="radio"  name="gender" value="Male">Male
+        <br>
+        <label for="phonenumber" >Phone Number : </label>
+        <input type="number" id="phonenumber" placeholder="000-000-0000" required>
+        <br>
+        <label for="email" >E-mail : </label> 
+        <input type="email" id="email" placeholder="abcd@gmail.com" required>
+        <br>
+        <button type="submit" id="submit-btn" >Submit</button>
+        <button id="close">close</button>
+    </form>
+    </dialog>
+    <script src="studentdetails.js"></script>
+</body>
+</html>
+<!-- display.appendChild(tdName);
+		display.appendChild(tdAge);
+		display.appendChild(tdSex);
+		display.appendChild(tdPhone);
+		display.appendChild(tdEmail); -->
